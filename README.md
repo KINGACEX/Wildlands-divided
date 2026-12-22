@@ -2,7 +2,7 @@
 
 An open-world multiplayer faction-warfare, survival and strategy game for Roblox.
 
-**Status:** Pre-production design documentation  
+**Status:** Pre-production and foundation scaffold  
 **Platform:** Roblox Studio / Luau  
 **Target devices:** Mobile, PC, tablet and supported consoles  
 **Target server population:** 30–50 players
@@ -22,9 +22,11 @@ Neither faction is inherently villainous.
 ## Documentation
 - [Game Design Document](docs/GAME_DESIGN_DOCUMENT.md)
 - [World Blueprint](docs/WORLD_BLUEPRINT.md)
+- [World Blueprint v5 — Map and Navigation UI](docs/WORLD_BLUEPRINT_V5_MAP_UI.md)
 - [Campaign System](docs/CAMPAIGN_SYSTEM.md)
 - [Economy and Monetisation](docs/ECONOMY_MONETIZATION.md)
 - [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md)
+- [Phase 1 Foundation](docs/PHASE_1_FOUNDATION.md)
 - [Development Roadmap](docs/ROADMAP.md)
 - [Decisions and Status Register](docs/DECISIONS_AND_STATUS.md)
 
@@ -46,4 +48,5 @@ Neither faction is inherently villainous.
 7. Validate greybox gameplay before visual production.
 8. Never mark a feature complete without implementation evidence.
 
-**Repository setup note:** This repository contains design documents. Roblox implementation, testing and publishing have not been performed by this documentation setup.
+## Current implementation status
+The dev/phase-1-foundation branch contains the initial Rojo/Luau scaffold. Repository-level project-structure checks are being added. Roblox Studio sync, Luau runtime behaviour, multiplayer faction assignment and campaign transitions still require Studio validation. The project is not yet a playable game.
