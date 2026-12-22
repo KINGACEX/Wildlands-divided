@@ -102,7 +102,7 @@ docs/
   references/
     ART_DIRECTION_REFERENCES.md
     images/
-      wildlands-activities-six-scene-reference.jpg
+      wildlands-activities-six-scene-reference.png
       wildlands-gameplay-activities-poster.jpg
       wildlands-faction-operations-poster.jpg
 ```
