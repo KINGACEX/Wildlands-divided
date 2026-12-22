@@ -24,7 +24,7 @@ The following three generated concept sheets have been approved as visual direct
 
 | Reference ID | Suggested repository filename | Main content |
 |---|---|---|
-| ref-06 | `wildlands-activities-six-scene-reference.jpg` | Battlefield action; campaign strategy meeting; solo exploration; captain election; construction and engineering; logistics and coordination |
+| ref-06 | `wildlands-activities-six-scene-reference.png` | Battlefield action; campaign strategy meeting; solo exploration; captain election; construction and engineering; logistics and coordination |
 | ref-07 | `wildlands-gameplay-activities-poster.jpg` | Battlefield; strategy; captain election; solo exploration; construction; squad deployment; medic support; command; territory capture; training; logistics; victory ceremony |
 | ref-08 | `wildlands-faction-operations-poster.jpg` | Battlefield action; strategy meeting; solo exploration; captain election; construction; squad formation; medic support; scout reconnaissance; logistics; faction headquarters; training; victory ceremony |
 
