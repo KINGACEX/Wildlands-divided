@@ -18,7 +18,10 @@
 - [ ] Validate Luau runtime and service lifecycle in Studio.
 - [ ] Validate faction balancing with multiple clients.
 - [ ] Validate campaign phase transitions with shortened test durations.
-- [ ] Add automated Luau tests or a supported lint/type-check pipeline.
+- [x] Add first four-client Luau foundation smoke test using pinned rbx-headless.
+- [x] Add CI workflow to build the pinned runner from source and execute the smoke test.
+- [ ] Confirm headless CI run passes and review its full simulation report.
+- [ ] Expand automated coverage for player joins/leaves, faction assignment edge cases, campaign transitions and failure handling.
 - [ ] Confirm no runtime errors in Studio Output.
 
 **Exit criterion:** reliable launch, validated service lifecycle and faction assignment, and passing repository checks. Phase 1 is not complete until Studio checks pass.
