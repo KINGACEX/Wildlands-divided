@@ -1,0 +1,67 @@
+# Headless testing with rbx-headless
+
+**Status:** Integration plan and first smoke test committed; execution pending CI.
+
+## Purpose
+
+Use [KINGACEX/rbx-headless](https://github.com/KINGACEX/rbx-headless) to run fast Luau logic and simulated multiplayer checks for the WILDLANDS: DIVIDED Rojo project without launching Roblox Studio.
+
+The runner can build a Rojo project, start server scripts, join simulated clients, execute assertions, and provide isolated in-memory DataStore tests. Its Roblox APIs are approximations, not the full Roblox engine.
+
+## Pinned runner source
+
+The CI workflow checks out the runner at commit:
+
+`470a253bf226623ec117d0e656e607ced7329f7d`
+
+This pins a reviewed source snapshot rather than tracking a moving branch. The runner's Cargo package metadata identifies the upstream project as `Intelfy-Co/rbx-headless`; the KINGACEX repository is the project copy used by this workflow. Review upstream changes and update the pin deliberately.
+
+License declared by the runner: MIT. Retain its license and attribution when redistributing or modifying its source.
+
+## First integration test
+
+`tests/headless/foundation.test.luau` checks:
+
+- Four simulated players join.
+- Frostguard and Verdant Teams are created.
+- Team AutoAssignable is disabled.
+- Players receive valid, matching Team and FactionId values.
+- Faction populations differ by no more than one.
+- Shared game and faction configuration loads.
+- All five initial territories exist and begin neutral.
+- Campaign starts in Mobilisation with the configured 90-minute duration.
+- Faction assignments and attributes are visible to each simulated client.
+
+Run from the WILDLANDS repository root after installing the pinned runner:
+
+```sh
+rbx-headless --play -p . --players 4 --strict --json tests/headless/foundation.test.luau
+```
+
+A pass is evidence for these assertions in the simulator only. It is not proof of exact Roblox replication, terrain, streaming, physics, real DataStore behaviour or live network timing.
+
+## Local setup
+
+Requirements and installation instructions are maintained in the runner's README. Use a trusted checkout, stable Rust and the platform's documented C++ build tools. Build/install the pinned revision, then run the command above.
+
+The CI workflow builds from the pinned source checkout. It does not download an unpinned prebuilt executable.
+
+## What must still be tested in Roblox Studio
+
+- Real Team and attribute replication under Roblox networking.
+- Spawn behaviour and character lifecycle.
+- StreamingEnabled and map loading.
+- Terrain and exact collision/physics.
+- Mobile touch controls and camera behaviour.
+- Live DataStore budgets, retries and server shutdown.
+- Real 30–50 player performance.
+- All visual, audio and asset-dependent behaviour.
+
+## Test policy
+
+- Run only this trusted project and reviewed test files.
+- Keep replay/video capture off unless explicitly requested for a visual debugging task.
+- Do not use the simulator's startup success as a substitute for assertions.
+- Review logs, warnings, waiting children, simulation limits and missing assets.
+- Never change game logic merely to make the test pass; fix the underlying defect or document a genuine simulator limitation.
+- Start a fresh session after source edits.
