@@ -1,6 +1,6 @@
 # Headless testing with rbx-headless
 
-**Status:** Integration plan and first smoke test committed; execution pending CI.
+**Status:** Integration and first smoke test committed. CI now builds the pinned runner and installs Rojo before invoking the simulator; the first execution exposed a missing Rojo dependency, so the corrected workflow is being revalidated.
 
 ## Purpose
 
@@ -44,7 +44,7 @@ A pass is evidence for these assertions in the simulator only. It is not proof o
 
 Requirements and installation instructions are maintained in the runner's README. Use a trusted checkout, stable Rust and the platform's documented C++ build tools. Build/install the pinned revision, then run the command above.
 
-The CI workflow builds from the pinned source checkout. It does not download an unpinned prebuilt executable.
+The CI workflow builds from the pinned source checkout, installs the Rojo CLI with Cargo, and then runs the test. It does not download an unpinned prebuilt runner executable.
 
 ## What must still be tested in Roblox Studio
 
