@@ -21,14 +21,16 @@
 - [ ] Validate campaign phase transitions with shortened test durations in Studio.
 - [x] Add first four-client Luau foundation smoke test using pinned rbx-headless.
 - [x] Add CI workflow to build the pinned runner from source and execute the smoke test.
-- [x] Confirm headless CI run passed on commit 9ebd8e2c29b932f655803493a30292471e7a01f7; review job-step results.
+- [x] Confirm initial headless CI run passed on commit 9ebd8e2c29b932f655803493a30292471e7a01f7; review job-step results.
+- [x] Re-run both CI workflows on latest foundation commit `707c011cdd358fd7a715d1fb35bdb7cc26b1c3ba`; both completed successfully.
 - [ ] Expand automated coverage for player joins/leaves, faction assignment edge cases, campaign transitions and failure handling.
 - [ ] Confirm no runtime errors in Studio Output.
 
 **Verified CI evidence (22 December 2026):**
-- Headless Roblox foundation tests: [run 51099471868](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471868) — completed successfully.
-- Project structure checks: [run 51099471963](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471963) — completed successfully.
-- Both runs target commit `9ebd8e2c29b932f655803493a30292471e7a01f7`.
+- Latest headless Roblox foundation tests: [run 51107113512](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51107113512) — completed successfully, including runner build, Rojo installation and four-client assertions.
+- Latest project structure checks: [run 51107113385](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51107113385) — completed successfully.
+- Both latest runs target foundation commit `707c011cdd358fd7a715d1fb35bdb7cc26b1c3ba`.
+- Earlier baseline runs: [headless 51099471868](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471868) and [structure 51099471963](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471963), both successful on `9ebd8e2c29b932f655803493a30292471e7a01f7`.
 
 **Current code-audit limitations (not defects in the narrow smoke-test scope):**
 - Campaign phase lengths are currently fixed to a 90-minute schedule; the documented 60–120-minute configuration range is not implemented as a variable phase schedule.
