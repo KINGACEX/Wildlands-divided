@@ -14,7 +14,8 @@
 - [x] Server bootstrap and initial services committed.
 - [x] Repository structure validation workflow added.
 - [x] Repository validation workflow passed on commit 9ebd8e2c29b932f655803493a30292471e7a01f7.
-- [ ] Validate Rojo sync in Roblox Studio.
+- [x] Document the safe Studio/Rojo G0 procedure in `docs/STUDIO_ROJO_VALIDATION_RUNBOOK.md`.
+- [ ] Execute and record Rojo sync in Roblox Studio.
 - [ ] Validate Luau runtime and service lifecycle in Studio.
 - [ ] Validate faction balancing with multiple real Roblox clients.
 - [ ] Validate campaign phase transitions with shortened test durations in Studio.
