@@ -1,6 +1,6 @@
 # Headless testing with rbx-headless
 
-**Status:** First four-client foundation smoke test passed in GitHub Actions on 22 December 2026. This validates the listed Luau assertions in the pinned simulator, not the full Roblox engine or a playable release.
+**Status:** Four-client foundation smoke test and repository structure checks passed in GitHub Actions on 22 December 2026. These validate the listed Luau assertions in the pinned simulator and repository structure only, not the full Roblox engine or a playable release.
 
 ## Purpose
 
@@ -32,7 +32,14 @@ License declared by the runner: MIT. Retain its license and attribution when red
 - Campaign starts in Mobilisation with the configured 90-minute duration.
 - Faction assignments and attributes are visible to each simulated client.
 
-**CI evidence:** [Headless Roblox foundation tests — run 51064511376](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51064511376) completed successfully on commit `52208d4b509faac7c60f877f6289d88a290576cf`. The runner build, Rojo installation and four-client foundation assertions all completed successfully.
+## CI evidence
+
+The following GitHub Actions runs completed successfully on 22 December 2026 for commit `9ebd8e2c29b932f655803493a30292471e7a01f7`:
+
+- [Headless Roblox foundation tests — run 51099471868](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471868): runner build, Rojo installation and four-client foundation assertions passed.
+- [Project structure checks — run 51099471963](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471963): Rojo project JSON and required project-file/configuration checks passed.
+
+An earlier successful headless run is [run 51064511376](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51064511376), on commit `52208d4b509faac7c60f877f6289d88a290576cf`.
 
 Run from the WILDLANDS repository root after installing the pinned runner:
 
