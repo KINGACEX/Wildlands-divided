@@ -43,7 +43,7 @@ Exact amounts are **UNKNOWN / not approved**. Rewards must be tuned using campai
 
 ### No pay-to-win rule
 
-Robux-funded WDC must not let a faction exceed public-campaign deployment caps or purchase exclusive competitive access. Faction-funded assets are shared assets governed by the same server-side caps, availability rules and upkeep rules for both factions. Paid personal power-ups require balance tests and cannot guarantee victory or bypass role/campaign restrictions.
+Robux-funded WDC must not let a faction exceed public-campaign deployment caps or purchase exclusive competitive access. Faction-funded assets are shared assets governed by the same server-side caps, availability rules and upkeep rules for both factions. **Paid personal power-ups are not approved for use in public competitive campaigns.** A balance test alone is not sufficient to establish fairness. Until a separate policy decision defines a permitted non-competitive effect and demonstrates parity, purchased power-up tokens and OVERDRIVE must remain unavailable in public campaigns. No paid effect may improve damage, protection, movement, objective speed, information access, territory influence, deployment priority or team resources in public campaigns.
 
 ## 3. Proposed service boundaries
 
