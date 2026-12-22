@@ -23,6 +23,7 @@ Neither faction is inherently villainous.
 - [Game Design Document](docs/GAME_DESIGN_DOCUMENT.md)
 - [World Blueprint](docs/WORLD_BLUEPRINT.md)
 - [World Blueprint v5 — Map and Navigation UI](docs/WORLD_BLUEPRINT_V5_MAP_UI.md)
+- [Headless Testing with rbx-headless](docs/HEADLESS_TESTING.md)
 - [Campaign System](docs/CAMPAIGN_SYSTEM.md)
 - [Economy and Monetisation](docs/ECONOMY_MONETIZATION.md)
 - [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md)
