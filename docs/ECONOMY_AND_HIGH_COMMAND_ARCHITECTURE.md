@@ -130,9 +130,10 @@ Do not create product IDs or prices in this design phase. Store products are blo
 2. The store shows exact effect, duration, limitations, cooldown and price.
 3. Purchase is made with Robux through the platform flow.
 4. Server receipt processing grants a persistent token/entitlement.
-5. Player may activate it when role and campaign rules permit.
-6. Server validates and consumes it according to the defined token type.
-7. Unused purchased tokens persist across campaign boundaries.
+5. The token remains inventory-only until a separate public-campaign eligibility policy is explicitly approved.
+6. Any permitted activation mode must be server-validated and must not transfer practice benefits or rewards into public campaigns.
+7. Server validates and consumes it according to the approved token lifecycle.
+8. Unused purchased tokens persist across campaign boundaries.
 
 ### OVERDRIVE
 - Robux-only, premium-priced, single-use token.
