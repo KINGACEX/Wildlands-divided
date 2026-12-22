@@ -22,14 +22,15 @@
 - [x] Add first four-client Luau foundation smoke test using pinned rbx-headless.
 - [x] Add CI workflow to build the pinned runner from source and execute the smoke test.
 - [x] Confirm initial headless CI run passed on commit 9ebd8e2c29b932f655803493a30292471e7a01f7; review job-step results.
-- [x] Re-run both CI workflows on latest foundation commit `707c011cdd358fd7a715d1fb35bdb7cc26b1c3ba`; both completed successfully.
+- [x] Re-run both CI workflows on foundation commit `78dd5b69f15ddc588ebf682ecd66f1f221c9c92a`; both completed successfully.
 - [ ] Expand automated coverage for player joins/leaves, faction assignment edge cases, campaign transitions and failure handling.
 - [ ] Confirm no runtime errors in Studio Output.
 
 **Verified CI evidence (22 December 2026):**
-- Latest headless Roblox foundation tests: [run 51107113512](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51107113512) — completed successfully, including runner build, Rojo installation and four-client assertions.
-- Latest project structure checks: [run 51107113385](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51107113385) — completed successfully.
-- Both latest runs target foundation commit `707c011cdd358fd7a715d1fb35bdb7cc26b1c3ba`.
+- Latest headless Roblox foundation tests: [run 51117927353](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51117927353) — completed successfully, including runner build, Rojo installation and four-client assertions.
+- Latest project structure checks: [run 51117927496](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51117927496) — completed successfully.
+- Both latest runs target foundation commit `78dd5b69f15ddc588ebf682ecd66f1f221c9c92a`.
+- Previous successful headless run [51117776872](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51117776872) also completed on the preceding docs update.
 - Earlier baseline runs: [headless 51099471868](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471868) and [structure 51099471963](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471963), both successful on `9ebd8e2c29b932f655803493a30292471e7a01f7`.
 
 **Current code-audit limitations (not defects in the narrow smoke-test scope):**
