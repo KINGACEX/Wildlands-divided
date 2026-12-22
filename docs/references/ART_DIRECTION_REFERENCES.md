@@ -30,6 +30,17 @@ The following three generated concept sheets have been approved as visual direct
 
 **Asset upload status:** The three generated image files are not yet present in this repository. Do not treat this documentation entry as proof that the binary image assets have been committed. Add the files under `docs/references/images/` and verify their GitHub paths before marking the image upload complete.
 
+## Library asset audit — 22 December 2026
+
+The following image files have now been located in the ChatGPT Library and visually inspected. They are not yet committed to this repository.
+
+| Library asset | Audit result | Repository treatment |
+|---|---|---|
+| `Roblox Sci-Fi Faction Strategy Montage_2.png` | Six-panel montage showing battlefield activity, command-room planning, solo exploration, faction election/assembly, construction/logistics and headquarters coordination. This matches the subject of ref-06. | Candidate source for ref-06. Preserve the original PNG; do not rename it to a JPG without an actual conversion. |
+| `Wildlands: Divided — Faction Warfare Guide.png` | Broad game pitch/handbook poster covering factions, regions, territories, roles, gameplay, UI, future machines and roadmap. | Supplementary project overview only. It is not a verified substitute for ref-07 or ref-08. |
+
+The remaining two approved expanded concept sheets (ref-07 and ref-08) have not been positively identified in the Library. Do not substitute the broad guide poster for either missing sheet. No image binaries have been uploaded to GitHub by this audit.
+
 ## Scene-by-scene design guidance
 
 ### Battlefield action
