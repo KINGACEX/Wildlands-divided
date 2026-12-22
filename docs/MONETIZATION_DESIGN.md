@@ -171,9 +171,12 @@ Players should be able to understand an ability before deciding whether to acqui
 - Trials take place in a controlled practice environment or a clearly marked non-competitive demonstration.
 - Each sample explains the skill's role, duration, cooldown, limitations and any campaign restrictions.
 - A sample is not a permanent unlock and cannot be repeatedly exploited for campaign rewards.
-- If a player acquires a reusable skill, its ownership persists across campaigns.
-- An acquired skill that is not activated during the player's first campaign remains in their inventory for later campaigns. Campaign end must not silently delete unused owned skills.
-- Inventory and ownership are account-level; activation and cooldown rules are enforced by the server.
+- Every standard power-up skill is purchased with Robux only; WDC cannot buy, unlock or replenish personal power-ups.
+- Every standard power-up has a free sample/trial. The sample demonstrates the ability but does not grant ownership or a permanent competitive-use entitlement.
+- OVERDRIVE is the single exception: it has no free sample and is a premium, expensive, single-use token. Its full effect and restrictions must be shown before purchase.
+- Purchased power-up entitlements/tokens persist at account level across campaigns. If unused in the first campaign, they remain available in later campaigns.
+- Campaign end must never silently delete an unused purchased token. Activation, consumption, cooldown and entitlement checks are server-authoritative.
+- No power-up may guarantee victory, grant invulnerability or bypass role, campaign or deployment limits.
 
 ### Exceptional premium skill concept: OVERDRIVE
 
@@ -214,8 +217,11 @@ The catalogue is a design direction, not a commitment that all listed vehicles o
 
 ### Treasury safeguards
 
-- Fundraising uses earned in-game currency by default; no Robux contribution is required.
-- Contributions are voluntary and the UI must not shame or pressure non-contributors.
+- Fundraising uses Wildlands Credits (WDC), the shared in-game currency.
+- Players earn WDC through campaign results, with the winning faction receiving a victory reward and the other faction still receiving a smaller participation/objective reward so the economy does not permanently snowball.
+- Players may also buy clearly priced WDC packages from the official WILDLANDS: DIVIDED in-game store using Robux.
+- Players contribute WDC voluntarily; no direct Robux donations or paid votes are permitted.
+- The UI must not shame or pressure non-contributors.
 - Captains cannot withdraw treasury funds, redirect them to personal inventories or secretly alter targets.
 - All treasury changes and purchases are logged and visible to faction members.
 - Define a clear campaign-end rule before launch: either refund contributors proportionally or carry the exact fundraiser progress into the next campaign. Do not mix the two without clear disclosure.
@@ -230,7 +236,7 @@ Faction-funded APCs, tanks and support bots are faction assets, not personal pur
 
 ## 12. Faction identity customisation
 
-Both Frostguard and Verdant retain recognisable default identities. Captains can use completed identity fundraisers to unlock a faction-wide selection from an approved catalogue.
+Both Frostguard and Verdant retain recognisable default identities. If members want to replace or customise those defaults, the faction must complete a communal identity fundraiser using WDC. This is the shared funding route for faction-wide identity changes; it is not an individual purchase. Once unlocked and approved, the selected identity applies to all faction members, including members who did not contribute. The fundraiser catalogue must cover the complete shared identity system, not merely a single banner or uniform item.
 
 Customisable categories:
 - Banners and flag patterns.
@@ -267,10 +273,60 @@ The pass is separate from faction identity fundraisers:
 
 | System | Currency / purchase | Beneficiary |
 |---|---|---|
-| Standard ability unlock | Earned currency or approved optional purchase | Individual player |
-| OVERDRIVE token | Proposed premium purchase | Individual player; one-use token |
-| Faction equipment fundraiser | Earned in-game currency | Entire faction |
-| Faction identity fundraiser | Earned in-game currency | Entire faction |
+| Standard personal power-ups | Robux only; free samples available | Individual player |
+| OVERDRIVE token | Robux only; no free sample; single-use | Individual player |
+| Faction equipment fundraiser | WDC earned through play or bought in the store with Robux | Entire faction |
+| Faction identity fundraiser | WDC earned through play or bought in the store with Robux | Entire faction |
 | Founder's Command Collection | One-time Robux Game Pass | Individual player; cosmetics only |
 
-Do not sell randomised paid ability rolls, paid fundraiser contributions, or paid votes over faction decisions. Do not make players feel responsible for paying to keep their faction competitive. Keep free routes to useful personal progression and meaningful faction contribution.
+WDC is the general faction-economy currency. It cannot purchase personal power-ups. Robux purchases of WDC must be transparent, fixed-quantity transactions, not randomised rewards. Do not sell paid votes over faction decisions. Do not make players feel responsible for paying to keep their faction competitive. Keep meaningful non-paying participation routes and fair campaign rewards.
+
+## 15. Faction High Command: Captain and three Generals
+
+Each faction has one elected Captain and up to three Generals. The three General positions are distinct command offices, not interchangeable duplicate ranks.
+
+### Captain — faction commander
+- One position per faction, selected through a faction election.
+- Sets overall campaign priorities and coordinates the faction's leadership.
+- Nominates up to three Generals, subject to the faction's appointment approval process.
+- Proposes faction-wide projects and fundraisers.
+- Cannot unilaterally withdraw treasury funds, bypass a required vote or grant personal access to shared faction assets.
+
+### General 1 — Defence and Security
+- Coordinates headquarters security and defensive readiness.
+- Organises defensive assignments and communicates threat reports.
+- Coordinates the Defender role and relevant defensive squads.
+- Cannot independently control faction treasury purchases.
+
+### General 2 — Logistics and Procurement
+- Coordinates supplies, transport, construction support and approved asset readiness.
+- Tracks faction equipment availability and logistics requests.
+- Coordinates Engineers and logistics squads.
+- May administer approved procurement workflows but cannot withdraw or redirect treasury funds.
+
+### General 3 — Operations and Intelligence
+- Coordinates campaign objectives, reconnaissance reporting and operational planning.
+- Helps organise Scout and Intelligence role activity.
+- Maintains the faction's operational picture and communicates priorities.
+- Cannot unilaterally change campaign rules or override the Captain's lawful command permissions.
+
+### Appointment, accountability and limits
+- The Captain is elected by eligible faction members.
+- The Captain may nominate up to three Generals; appointments require a transparent faction approval process.
+- Each General receives only the permissions needed for their assigned office.
+- Vacant offices remain vacant until a replacement is approved; a faction may operate with fewer than three Generals.
+- Leadership changes revoke old permissions and transfer command responsibilities safely.
+- Leadership insignias, titles and uniform details distinguish the Captain and each General, while remaining visually consistent with the faction's active identity package.
+- Rank grants coordination authority, not superior personal combat statistics or paid gameplay advantages.
+- The Captain and Generals cannot use Robux purchases to obtain leadership positions or additional command authority.
+
+**Initial command structure:**
+
+| Office | Maximum per faction | Primary remit |
+|---|---:|---|
+| Captain | 1 | Overall faction command |
+| General of Defence and Security | 1 | Defensive coordination |
+| General of Logistics and Procurement | 1 | Logistics and asset readiness |
+| General of Operations and Intelligence | 1 | Objectives and reconnaissance |
+
+The three General offices are the unique leadership roles confirmed in the design discussion. Exact election duration, voting thresholds, removal procedure and permission matrix remain to be specified before implementation.
