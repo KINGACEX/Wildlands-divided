@@ -32,5 +32,8 @@ jobs:
       - name: Build pinned rbx-headless source
         run: cargo install --locked --path tools/rbx-headless
 
+      - name: Install Rojo project builder
+        run: cargo install rojo --locked
+
       - name: Run four-client foundation assertions
         run: rbx-headless --play -p . --players 4 --strict --json tests/headless/foundation.test.luau
