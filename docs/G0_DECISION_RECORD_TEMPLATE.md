@@ -52,6 +52,7 @@ Do not set numerical performance targets until representative device measurement
 | Check | Required evidence | Result |
 |---|---|---|
 | Repository baseline | Clean working tree and exact commit SHA | BLOCKED / NOT RUN |
+| Place artifact identity | Exact local place filename/version or artifact hash, with backup reference | BLOCKED / NOT RUN |
 | Rojo connection | CLI and plugin versions; successful local connection | BLOCKED / NOT RUN |
 | Hierarchy sync | Explorer screenshot showing expected shared/server hierarchy | BLOCKED / NOT RUN |
 | Runtime initialisation | Server Output log without runtime errors | BLOCKED / NOT RUN |
@@ -69,7 +70,7 @@ G0 may be marked **PASSED** only when all of the following are true:
 - [ ] Place ownership and backup strategy are documented.
 - [ ] Geometry ownership workflow has been trialled and is reproducible.
 - [ ] Streaming policy is recorded with a test plan.
-- [ ] At least one supported Android test device is identified.
+- [ ] At least one supported Android test device is identified and its model, OS, Roblox client version and network test conditions are recorded.
 - [ ] Rojo sync and Phase 1 Studio runtime smoke checks pass in a disposable place.
 - [ ] Evidence is stored and linked without exposing personal information.
 - [ ] Project owner reviews the record and explicitly accepts the G1 boundary.
