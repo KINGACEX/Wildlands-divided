@@ -13,16 +13,21 @@
 - [x] Shared configuration and faction definitions committed.
 - [x] Server bootstrap and initial services committed.
 - [x] Repository structure validation workflow added.
-- [ ] Run the repository validation workflow successfully.
+- [x] Repository validation workflow passed on commit 9ebd8e2c29b932f655803493a30292471e7a01f7.
 - [ ] Validate Rojo sync in Roblox Studio.
 - [ ] Validate Luau runtime and service lifecycle in Studio.
-- [ ] Validate faction balancing with multiple clients.
-- [ ] Validate campaign phase transitions with shortened test durations.
+- [ ] Validate faction balancing with multiple real Roblox clients.
+- [ ] Validate campaign phase transitions with shortened test durations in Studio.
 - [x] Add first four-client Luau foundation smoke test using pinned rbx-headless.
 - [x] Add CI workflow to build the pinned runner from source and execute the smoke test.
-- [ ] Confirm headless CI run passes and review its full simulation report.
+- [x] Confirm headless CI run passed on commit 9ebd8e2c29b932f655803493a30292471e7a01f7; review job-step results.
 - [ ] Expand automated coverage for player joins/leaves, faction assignment edge cases, campaign transitions and failure handling.
 - [ ] Confirm no runtime errors in Studio Output.
+
+**Verified CI evidence (22 December 2026):**
+- Headless Roblox foundation tests: [run 51099471868](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471868) — completed successfully.
+- Project structure checks: [run 51099471963](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471963) — completed successfully.
+- Both runs target commit `9ebd8e2c29b932f655803493a30292471e7a01f7`.
 
 **Exit criterion:** reliable launch, validated service lifecycle and faction assignment, and passing repository checks. Phase 1 is not complete until Studio checks pass.
 
