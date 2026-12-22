@@ -30,6 +30,14 @@ end
 
 assert(math.abs(counts.Frostguard - counts.Verdant) <= 1, "Faction populations are not balanced")
 
+-- A valid preassigned Team must also receive its matching replicated attribute.
+local factionService = require(ServerScriptService.Server.Services.FactionService)
+local existingPlayer = players[1]
+existingPlayer:SetAttribute("FactionId", nil)
+local existingFaction = factionService:AssignPlayer(existingPlayer)
+assert(existingPlayer.Team and existingPlayer.Team.Name == existingFaction, "Existing faction assignment changed unexpectedly")
+assert(existingPlayer:GetAttribute("FactionId") == existingFaction, "Preassigned Team did not restore FactionId attribute")
+
 local gameConfig = require(ReplicatedStorage.Shared.Config.GameConfig)
 assert(gameConfig.GameTitle == "WILDLANDS: DIVIDED", "Incorrect game title")
 assert(gameConfig.CampaignDurationSeconds == 90 * 60, "Default campaign duration must be 90 minutes")
