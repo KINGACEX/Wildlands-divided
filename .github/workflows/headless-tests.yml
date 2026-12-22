@@ -1,0 +1,36 @@
+name: Headless Roblox foundation tests
+
+on:
+  push:
+    branches: [main, "dev/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rbx-headless:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Check out WILDLANDS: DIVIDED
+        uses: actions/checkout@v4
+
+      - name: Check out pinned rbx-headless runner
+        uses: actions/checkout@v4
+        with:
+          repository: KINGACEX/rbx-headless
+          ref: 470a253bf226623ec117d0e656e607ced7329f7d
+          path: tools/rbx-headless
+          persist-credentials: false
+
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build pinned rbx-headless source
+        run: cargo install --locked --path tools/rbx-headless
+
+      - name: Run four-client foundation assertions
+        run: rbx-headless --play -p . --players 4 --strict --json tests/headless/foundation.test.luau
