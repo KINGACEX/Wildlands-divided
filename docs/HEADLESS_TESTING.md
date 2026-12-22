@@ -34,10 +34,15 @@ License declared by the runner: MIT. Retain its license and attribution when red
 
 ## CI evidence
 
-The following GitHub Actions runs completed successfully on 22 December 2026 for commit `9ebd8e2c29b932f655803493a30292471e7a01f7`:
+The latest completed verification at the time of this update is on foundation commit `707c011cdd358fd7a715d1fb35bdb7cc26b1c3ba`:
 
-- [Headless Roblox foundation tests — run 51099471868](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471868): runner build, Rojo installation and four-client foundation assertions passed.
-- [Project structure checks — run 51099471963](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471963): Rojo project JSON and required project-file/configuration checks passed.
+- [Headless Roblox foundation tests — run 51107113512](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51107113512): runner build, Rojo installation and four-client foundation assertions passed.
+- [Project structure checks — run 51107113385](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51107113385): Rojo project JSON and required project-file/configuration checks passed.
+
+Earlier baseline runs completed successfully on 22 December 2026 for commit `9ebd8e2c29b932f655803493a30292471e7a01f7`:
+
+- [Headless Roblox foundation tests — run 51099471868](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471868).
+- [Project structure checks — run 51099471963](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471963).
 
 An earlier successful headless run is [run 51064511376](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51064511376), on commit `52208d4b509faac7c60f877f6289d88a290576cf`.
 
