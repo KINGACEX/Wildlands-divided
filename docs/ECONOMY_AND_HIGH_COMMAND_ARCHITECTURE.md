@@ -156,7 +156,7 @@ Possible exits: `Voting → Cancelled`; `Active → Expired` or `Cancelled` only
 2. Faction members vote on the project/package. The voting threshold and eligibility rules must be set before implementation.
 3. If approved, the fundraiser becomes Active.
 4. Members voluntarily contribute WDC. The server validates balance and fundraiser status, then records the debit and contribution.
-5. At the target, the server atomically/transactionally marks the fundraiser complete and grants the shared unlock once.
+5. At the target, the server uses an idempotent completion state machine and durable reconciliation to mark the fundraiser complete and grant the shared unlock exactly once. Do not imply a cross-key atomic transaction: the player debit, faction credit and unlock may span separate DataStore keys. Contributions must remain disabled until a tested debit/credit recovery protocol is defined; completion must be retry-safe after partial failure.
 6. All members can inspect the progress and non-sensitive contribution ledger.
 
 One active fundraiser per faction is the initial limit. No Robux donations or paid votes. No contribution shaming, forced contributions or hidden auto-contributions.
