@@ -1,7 +1,7 @@
 # WILDLANDS: DIVIDED — Economy and High Command Policy Proposals
 
 **Status:** PROPOSED — decision framework only. Nothing in this document is approved policy or implemented behaviour.
-**Branch:** `docs/phase-2-and-fair-monetization`
+**Branch:** `integration/phase-2-docs-on-foundation`
 **Purpose:** Convert the open economy and leadership decisions into testable options without inventing live prices, Robux amounts, product IDs or gameplay effects.
 
 ## 1. Decision status and guardrails
