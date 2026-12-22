@@ -61,6 +61,8 @@ end
 
 function FactionService:AssignPlayer(player: Player): string
 	if player.Team and teamByFaction[player.Team.Name] then
+		-- Keep the replicated attribute consistent with an already-valid Team.
+		player:SetAttribute("FactionId", player.Team.Name)
 		return player.Team.Name
 	end
 
