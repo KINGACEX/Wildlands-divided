@@ -157,7 +157,21 @@ Possible exits: `Voting → Cancelled`; `Active → Expired` or `Cancelled` only
 3. If approved, the fundraiser becomes Active.
 4. Members voluntarily contribute WDC. The server validates balance and fundraiser status, then records the debit and contribution.
 5. At the target, the server uses an idempotent completion state machine and durable reconciliation to mark the fundraiser complete and grant the shared unlock exactly once. Do not imply a cross-key atomic transaction: the player debit, faction credit and unlock may span separate DataStore keys. Contributions must remain disabled until a tested debit/credit recovery protocol is defined; completion must be retry-safe after partial failure.
-6. All members can inspect the progress and non-sensitive contribution ledger.
+6. All members can inspect fundraiser progress and aggregate totals. A player's own contribution history may be shown privately to that player. Do not expose a named per-player contribution leaderboard or individual balances by default; any additional disclosure requires a separate privacy review and explicit design approval.
+
+### Proposed cross-record contribution recovery protocol
+
+This is a design requirement, not implemented transaction code. Before contributions are enabled, define and test a durable per-contribution transaction journal with a globally unique server-generated transaction ID and explicit states such as `Prepared`, `PlayerDebited`, `TreasuryCredited`, `Completed` and `Reversed`.
+
+- Validate faction membership, fundraiser state and available WDC on the server before creating a journal entry.
+- Make every wallet and treasury mutation idempotent against the same transaction ID; retries must return the recorded result rather than applying a second debit or credit.
+- Record the intended amount, player/faction/fundraiser identifiers, state transitions and timestamps. Do not trust a client-generated transaction ID or amount.
+- Reconcile incomplete journal entries after transient failures and on a controlled recovery path. A transaction must never be reported as completed while only one side of the transfer is durable.
+- If the debit succeeds but the credit cannot be completed, retry the credit from the journal. If the operation must be reversed, use a separately journaled, idempotent compensating credit and retain the audit trail.
+- Prevent concurrent contributions from overshooting the target or spending the same wallet balance twice; use server-side serialization/conditional updates and re-check state at each transition.
+- Keep contributions disabled if the journal or reconciliation process is unavailable or its state is ambiguous.
+
+The exact storage layout, locking/serialization strategy, retention policy and recovery operator workflow remain **PROPOSED** and require implementation tests before E2.
 
 One active fundraiser per faction is the initial limit. No Robux donations or paid votes. No contribution shaming, forced contributions or hidden auto-contributions.
 
