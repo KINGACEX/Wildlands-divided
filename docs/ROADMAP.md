@@ -29,6 +29,12 @@
 - Project structure checks: [run 51099471963](https://github.com/KINGACEX/Wildlands-divided/actions/runs/51099471963) — completed successfully.
 - Both runs target commit `9ebd8e2c29b932f655803493a30292471e7a01f7`.
 
+**Current code-audit limitations (not defects in the narrow smoke-test scope):**
+- Campaign phase lengths are currently fixed to a 90-minute schedule; the documented 60–120-minute configuration range is not implemented as a variable phase schedule.
+- The campaign service currently creates a fresh campaign after completion; durable results, campaign handover and recovery are not implemented.
+- TerritoryService is a neutral registry only. It has no capture, ownership transition or scoring mechanics.
+- These items belong to later campaign/territory and persistence phases. Do not treat the foundation smoke-test pass as evidence that they are implemented.
+
 **Exit criterion:** reliable launch, validated service lifecycle and faction assignment, and passing repository checks. Phase 1 is not complete until Studio checks pass.
 
 ## Phase 2 — World greybox
