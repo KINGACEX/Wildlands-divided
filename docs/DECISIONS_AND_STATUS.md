@@ -22,7 +22,17 @@ This register is the authority for decision status. Update it when the owner exp
 ## Approved in principle
 - LAST STAND one-time emergency return after campaign-life exhaustion. Price, eligibility and implementation unresolved.
 
-## Proposals
+## New economy proposals (22 Dec 2026)
+| Proposal | Status | Guardrail |
+|---|---|---|
+| One non-expiring one-use sample token for every standard field skill | PROPOSED | Tokens persist across campaigns until used |
+| COMMANDER'S STANDARD as the single no-trial exception | PROPOSED | Expensive permanent in-game commendation unlock; cosmetic presentation only |
+| Captain-led faction equipment fundraisers | PROPOSED | Earned in-game credits only; public ledger; no Robux treasury top-ups |
+| Faction identity fundraisers | PROPOSED | Member preview and vote; curated banners, insignias, uniforms and patterns |
+| FIELD COMMANDER COLLECTION Game Pass | PROPOSED | Cosmetics and convenience only; no combat or leadership advantage |
+| Campaign-limited APC/tank/support-bot requisitions | PROPOSED | Capped, counterable, campaign logistics assets; no paid-only vehicles |
+
+## Other proposals
 | Proposal | Status |
 |---|---|
 | 7,200 × 5,400 stud world | PROPOSED |
@@ -41,7 +51,7 @@ This register is the authority for decision status. Update it when the owner exp
 | Cosmetic marketplace and personalised recommendations | PROPOSED |
 
 ## Monetisation caution
-USD 50–65 equivalent LAST STAND price was discussed but is **not approved**. Do not implement or publish it. Any Robux pricing requires separate review for transparency, proportionality, age appropriateness and current platform rules.
+USD 50–65 equivalent LAST STAND price was discussed but is **not approved**. Do not implement or publish it. The FIELD COMMANDER COLLECTION Game Pass price is also TBD. Any Robux pricing requires separate review for transparency, proportionality, age appropriateness and current platform rules.
 
 ## Repository and implementation status
 | Item | Status |

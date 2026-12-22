@@ -1,0 +1,61 @@
+name: Project structure checks
+
+on:
+  push:
+    branches: [main, "dev/**"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate-project:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Rojo project JSON
+        run: python -m json.tool default.project.json > /dev/null
+
+      - name: Validate expected project files
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+
+          json.loads(Path("default.project.json").read_text(encoding="utf-8"))
+          required = [
+              "src/server/Bootstrap.server.lua",
+              "src/server/Services/CampaignService.lua",
+              "src/server/Services/FactionService.lua",
+              "src/server/Services/TerritoryService.lua",
+              "src/shared/Config/GameConfig.lua",
+              "src/shared/Config/FactionConfig.lua",
+          ]
+          missing = [path for path in required if not Path(path).is_file()]
+          if missing:
+              raise SystemExit("Missing required project files: " + ", ".join(missing))
+
+          game_config = Path("src/shared/Config/GameConfig.lua").read_text(encoding="utf-8")
+          faction_config = Path("src/shared/Config/FactionConfig.lua").read_text(encoding="utf-8")
+          territory = Path("src/server/Services/TerritoryService.lua").read_text(encoding="utf-8")
+
+          for expected in ("WILDLANDS: DIVIDED", "90 * 60"):
+              if expected not in game_config:
+                  raise SystemExit(f"GameConfig is missing expected value: {expected}")
+          for expected in ("Frostguard", "Verdant", "Frosthold", "Evergreen"):
+              if expected not in faction_config:
+                  raise SystemExit(f"FactionConfig is missing expected value: {expected}")
+          for expected in ("TheCrossroads", "Ironvale", "EchoResearch", "Riverbend", "GlacierPass"):
+              if expected not in territory:
+                  raise SystemExit(f"Territory registry is missing: {expected}")
+
+          print("Project structure and required configuration checks passed.")
+          PY
