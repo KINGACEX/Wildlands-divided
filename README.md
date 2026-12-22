@@ -24,6 +24,7 @@ Neither faction is inherently villainous.
 - [World Blueprint](docs/WORLD_BLUEPRINT.md)
 - [World Blueprint v5 — Map and Navigation UI](docs/WORLD_BLUEPRINT_V5_MAP_UI.md)
 - [Headless Testing with rbx-headless](docs/HEADLESS_TESTING.md)
+- [Roblox Studio and Rojo G0 Validation Runbook](docs/STUDIO_ROJO_VALIDATION_RUNBOOK.md)
 - [Campaign System](docs/CAMPAIGN_SYSTEM.md)
 - [Economy and Monetisation](docs/ECONOMY_MONETIZATION.md)
 - [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md)
@@ -50,4 +51,4 @@ Neither faction is inherently villainous.
 8. Never mark a feature complete without implementation evidence.
 
 ## Current implementation status
-The dev/phase-1-foundation branch contains the initial Rojo/Luau scaffold. Repository-level project-structure checks are being added. Roblox Studio sync, Luau runtime behaviour, multiplayer faction assignment and campaign transitions still require Studio validation. The project is not yet a playable game.
+The dev/phase-1-foundation branch contains the initial Rojo/Luau scaffold and a documented Studio/Rojo validation procedure. Repository-level project-structure checks and four-client simulator assertions have passed on the recorded CI commit. Roblox Studio sync, Luau runtime behaviour, live multiplayer faction assignment, campaign transitions, terrain, streaming and real-device performance still require validation. The project is not yet a playable game.
