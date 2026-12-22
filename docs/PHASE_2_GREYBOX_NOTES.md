@@ -1,7 +1,7 @@
 # WILDLANDS: DIVIDED — Phase 2 Greybox Notes
 
 **Status:** Planning document; no world geometry implemented by this document.
-**Branch:** `docs/phase-2-and-fair-monetization`
+**Branch:** `integration/phase-2-docs-on-foundation`
 **Scope:** Read-only audit findings and proposed acceptance plan.
 
 ## 1. Verified baseline
